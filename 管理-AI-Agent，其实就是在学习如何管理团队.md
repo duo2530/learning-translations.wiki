@@ -187,8 +187,6 @@ Claude Code 将这一点区分得很明确：Prompt、`CLAUDE.md` 和 Skills 是
 
 你不必渴望成为管理者，但那些善于使用 Agent 的工程师，终究会在这个过程中学会管理。
 
-过度流程化正在成为新的微观管理。<sup>[1](#note-1)</sup>
-
 ---
 
 <a id="note-1"></a>
